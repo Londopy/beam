@@ -10,7 +10,7 @@ browsers; a tiny signaling server is only used to introduce them.
 
 ## Try it
 
-Live: https://londopy.github.io/beam/
+Live: https://londo.me/beam/
 
 Open it on two devices, or install it from the browser menu ("Add to Home
 Screen" / "Install app") to get an icon and full-screen window.
